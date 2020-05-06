@@ -1,15 +1,25 @@
 
-### Description
-
-### Example
+# Description
+PlantUML supports scaling of icons.
+However, current AWSEntity macros don't support this.
 See "Step 7 Add Scaling to AWSEntity Macro" in https://www.mytechiebits.com/PlantUMLSpriteLibraries
 
-### Acceptance Criteria
-- [ ] Add a new column
-- [ ] Drag and drop this card to the new column
-- [ ] Search for and add issues or PRs to your project
-- [ ] Manage automation on columns
-- [ ] [Archive a card](https://help.github.com/articles/archiving-cards-on-a-project-board/) or archive all cards in a column
+# Example
+Given https://github.com/awslabs/aws-icons-for-plantuml/blob/master/dist/Compute/Batch.puml 
+
+Add a scale parameter to each macro
+!define Batch(e_alias, e_label, e_techn, **scale**) AWSEntity(e_alias, e_label, e_techn, #D86613, Batch, Batch, **scale**)
+!define Batch(e_alias, e_label, e_techn, e_descr, **scale**) AWSEntity(e_alias, e_label, e_techn, e_descr, #D86613, Batch, Batch, **scale**)
+!define BatchParticipant(p_alias, p_label, p_techn, **scale**) AWSParticipant(p_alias, p_label, p_techn, #D86613, Batch, Batch, **scale**)
+!define BatchParticipant(p_alias, p_label, p_techn, p_descr, **scale**) AWSParticipant(p_alias, p_label, p_techn, p_descr, #D86613, Batch, Batch, **scale**)
+
+
+# Acceptance Criteria
+- [ ] As a user, I can easily scale an icon by making changes to my puml file icon Macro call only, so I can show the same icon in different sizes
+- [ ] As a user, I have a reference for how to do this - examples, documentation etc...
+- [ ] As a user, I can scale any icon in stdlib in the same way
+
+
 
 ***
 ### Project Board Card
