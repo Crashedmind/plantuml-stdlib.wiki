@@ -4,6 +4,7 @@
 # Proof Of Concept
 
 Bare.puml - a simpler version than AWSSimplified.puml
+
 `
 !definelong AWSEntity(e_sprite, e_color)
 rectangle "<color:e_color><$e_sprite></color>" 
@@ -12,11 +13,13 @@ rectangle "<color:e_color><$e_sprite></color>"
 
 
 Batch.puml
+
 `
 !define Batch(e_alias) AWSEntity(Batch, #D86613) as e_alias
 `
 
 User puml file
+
 `
 !#include Batch.puml 
 !#include Bare.puml 
