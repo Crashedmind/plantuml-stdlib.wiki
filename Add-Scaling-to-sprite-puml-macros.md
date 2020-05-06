@@ -18,7 +18,7 @@ Add a scale parameter to each macro (but not replace existing macros i.e. for ea
 
 !define BatchParticipant(p_alias, p_label, p_techn, p_descr, **scale**) AWSParticipant(p_alias, p_label, p_techn, p_descr, #D86613, Batch, Batch, **scale**)
 
-A simplified example: 
+## A simplified example: 
 Batch(whatever,2) 
 would resolve to 
 
