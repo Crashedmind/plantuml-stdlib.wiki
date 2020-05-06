@@ -8,7 +8,7 @@ See section "Add Scaling to AWSEntity Macro" in https://www.mytechiebits.com/Pla
 # Example
 Given https://github.com/awslabs/aws-icons-for-plantuml/blob/master/dist/Compute/Batch.puml 
 
-Add a scale parameter to each macro:
+Add a scale parameter to each macro (but not replace existing macros i.e. for each existing macro, add a duplicate that also supports scale):
 
 !define Batch(e_alias, e_label, e_techn, **scale**) AWSEntity(e_alias, e_label, e_techn, #D86613, Batch, Batch, **scale**)
 
