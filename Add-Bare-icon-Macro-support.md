@@ -2,17 +2,21 @@
 
 
 # Proof Of Concept
+
+Bare.puml
 `
 !definelong AWSEntity(e_sprite, e_color)
 rectangle "<color:e_color><$e_sprite></color>" 
 !enddefinelong
 `
 
+
+Batch.puml
 `
-' Batch.puml
 !define Batch(e_alias) AWSEntity(Batch, #D86613) as e_alias
 `
 
+User puml file
 `
 !#include Batch.puml 
 !#include Bare.puml 
@@ -23,7 +27,8 @@ Batch(whatever)
 
 
 # Acceptance Criteria
-- [ ] As a user, I can easily scale an icon by making changes to my puml file icon Macro call only, so I can show the same icon in different sizes
+- [ ] As a user, I want to have the option to add an icon with the bare minimum effort and info (no label or technology but with color).
+- [ ] As a user, I want to an icon to appear if I call the same macro more than once.
 
 
 
