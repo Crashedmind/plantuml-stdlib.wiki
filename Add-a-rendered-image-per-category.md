@@ -11,7 +11,7 @@ First mentionedin https://github.com/awslabs/aws-icons-for-plantuml/pull/21#issu
 
 # Proof Of Concept
 A quickNdirty PoC has been done by editing the icon-build.py. 
-To show the icon with coloring - but without label and technology - this functionality was also PoC'd: 
+To show the icon with coloring - but without label and technology.
 
 This depends on https://github.com/Crashedmind/plantuml-stdlib/wiki/Add-Bare-icon-Macro-support
 
