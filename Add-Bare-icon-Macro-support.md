@@ -31,7 +31,7 @@ Batch(whatever)
 
 # Acceptance Criteria
 - [ ] As a user, I want to have the option to add an icon with the bare minimum effort and info (no label or technology but with color).
-- [ ] As a user, I want to an icon to appear if I call the same macro more than once.
+- [ ] As a user, I want the icon to appear if I call the same macro more than once.
 
 
 
