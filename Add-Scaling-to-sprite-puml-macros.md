@@ -17,9 +17,11 @@ Add a scale parameter to each macro
 
 !define BatchParticipant(p_alias, p_label, p_techn, p_descr, **scale**) AWSParticipant(p_alias, p_label, p_techn, p_descr, #D86613, Batch, Batch, **scale**)
 
-A simplified example: this would resolve to 
+A simplified example: 
+Batch(whatever,2) 
+would resolve to 
 !define Batch(e_alias, scale) AWSEntity(Batch*scale, #D86613) as e_alias
-Batch(whatever,2)
+
 
 
 # Acceptance Criteria
