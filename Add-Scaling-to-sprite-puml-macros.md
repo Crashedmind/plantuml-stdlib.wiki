@@ -1,8 +1,8 @@
 
 # Description
-PlantUML supports scaling of icons.
+PlantUML supports scaling of icons. 
 However, current AWSEntity macros don't support this.
-See "Step 7 Add Scaling to AWSEntity Macro" in https://www.mytechiebits.com/PlantUMLSpriteLibraries
+See section "Add Scaling to AWSEntity Macro" in https://www.mytechiebits.com/PlantUMLSpriteLibraries
 
 # Example
 Given https://github.com/awslabs/aws-icons-for-plantuml/blob/master/dist/Compute/Batch.puml 
@@ -12,6 +12,10 @@ Add a scale parameter to each macro
 !define Batch(e_alias, e_label, e_techn, e_descr, **scale**) AWSEntity(e_alias, e_label, e_techn, e_descr, #D86613, Batch, Batch, **scale**)
 !define BatchParticipant(p_alias, p_label, p_techn, **scale**) AWSParticipant(p_alias, p_label, p_techn, #D86613, Batch, Batch, **scale**)
 !define BatchParticipant(p_alias, p_label, p_techn, p_descr, **scale**) AWSParticipant(p_alias, p_label, p_techn, p_descr, #D86613, Batch, Batch, **scale**)
+
+A simplified example: this would resolve to 
+!define Batch(e_alias, scale) AWSEntity(Batch*scale, #D86613) as e_alias
+Batch(whatever,2)
 
 
 # Acceptance Criteria
