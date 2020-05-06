@@ -21,6 +21,7 @@ Add a scale parameter to each macro:
 A simplified example: 
 Batch(whatever,2) 
 would resolve to 
+
 !define Batch(e_alias, scale) AWSEntity(Batch*scale, #D86613) as e_alias
 
 
