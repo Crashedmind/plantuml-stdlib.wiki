@@ -25,6 +25,7 @@ would resolve to
 !define Batch(e_alias, scale) AWSEntity(Batch*scale, #D86613) as e_alias
 
 # Proof Of Concept
+Done per https://www.mytechiebits.com/PlantUMLSpriteLibraries
 
 # Acceptance Criteria
 - [ ] As a user, I can easily scale an icon by making changes to my puml file icon Macro call only, so I can show the same icon in different sizes
