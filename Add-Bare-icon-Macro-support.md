@@ -46,21 +46,23 @@ rectangle "<color:e_color><$e_sprite></color>\n\n==e_label" <<e_stereo>> as e_al
 
 ## Option 2: Don't put label and technology in the user puml file in the first place
 Bare.puml - a simpler version than AWSSimplified.puml
-
+````
 !definelong AWSEntity(e_sprite, e_color) rectangle "<color:e_color><$e_sprite></color>" !enddefinelong
+````
 
 Batch.puml
-
+````
 !define Batch(e_alias) AWSEntity(Batch, #D86613) as e_alias
+````
 
 User puml file
 
-` 
+```` 
 !#include Batch.puml 
 !#include Bare.puml
 
 Batch(whatever) 
-`
+````
 
 ***
 ### Project Board Card
