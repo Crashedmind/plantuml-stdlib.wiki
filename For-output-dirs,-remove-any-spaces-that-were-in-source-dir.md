@@ -1,5 +1,6 @@
 
 # Input: Example Source icons (GCP) 
+````
 ls -1 ../source/official/
 'AI and Machine Learning'
 'API Management'
@@ -14,8 +15,10 @@ Migration
 Networking
 Security
 Storage
+````
 
 # Output: 
+````
 ls -1 ../dist/
 AI_and_Machine_Learning
 API_Management
@@ -30,7 +33,7 @@ Migration
 Networking
 Security
 Storage
-
+````
 
 ***
 ### Project Board Card
