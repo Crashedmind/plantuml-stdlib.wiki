@@ -13,9 +13,8 @@ Users(sources, "Events", "millions of users", "description", 0.8)
 APIGateway(votingAPI, "Voting API", "user votes", "", 2)
 Cognito(userAuth, "User Authentication", "jwt to submit votes", "", 1.2)
 ````
-"Modes - Technical View.puml" below to highlight differences
+"Modes - Technical View.puml" equivalent below to highlight differences
 
-"Modes - Technical View.puml"
 ````
 Users(sources, "Events", "millions of users")
 APIGateway(votingAPI, "Voting API", "user votes")
