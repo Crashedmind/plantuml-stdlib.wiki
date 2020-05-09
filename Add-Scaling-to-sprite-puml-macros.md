@@ -5,24 +5,26 @@ However, current AWSEntity macros don't support this.
 
 See section "Add Scaling to AWSEntity Macro" in https://www.mytechiebits.com/PlantUMLSpriteLibraries
 
-# Example
-Given https://github.com/awslabs/aws-icons-for-plantuml/blob/master/dist/Compute/Batch.puml 
+# Example User file
 
-Add a scale parameter to each macro (but not replace existing macros i.e. for each existing macro, add a duplicate that also supports scale):
+"Modes - Technical Scale View.puml"
+````
+Users(sources, "Events", "millions of users", "description", 0.8)
+APIGateway(votingAPI, "Voting API", "user votes", "", 2)
+Cognito(userAuth, "User Authentication", "jwt to submit votes", "", 1.2)
+````
+"Modes - Technical View.puml" below to highlight differences
 
-!define Batch(e_alias, e_label, e_techn, **scale**) AWSEntity(e_alias, e_label, e_techn, #D86613, Batch, Batch, **scale**)
-
-!define Batch(e_alias, e_label, e_techn, e_descr, **scale**) AWSEntity(e_alias, e_label, e_techn, e_descr, #D86613, Batch, Batch, **scale**)
-
-!define BatchParticipant(p_alias, p_label, p_techn, **scale**) AWSParticipant(p_alias, p_label, p_techn, #D86613, Batch, Batch, **scale**)
-
-!define BatchParticipant(p_alias, p_label, p_techn, p_descr, **scale**) AWSParticipant(p_alias, p_label, p_techn, p_descr, #D86613, Batch, Batch, **scale**)
-
-## A simplified example: 
-Batch(whatever,2) 
-would resolve to 
-
-!define Batch(e_alias, scale) AWSEntity(Batch*scale, #D86613) as e_alias
+"Modes - Technical View.puml"
+````
+Users(sources, "Events", "millions of users")
+APIGateway(votingAPI, "Voting API", "user votes")
+Cognito(userAuth, "User Authentication", "jwt to submit votes")
+````
+# Decisions
+**less is more**
+1. Do NOT do scaling for sequence diagrams - it makes less sense.
+2. Add 1 macro only for scaling - rather than adding N more i.e. add a scale parameter for each existing macro - currently 3 (where N is the number of existing macros).
 
 # Proof Of Concept
 Done per https://www.mytechiebits.com/PlantUMLSpriteLibraries
