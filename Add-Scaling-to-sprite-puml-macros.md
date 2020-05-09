@@ -23,7 +23,7 @@ Cognito(userAuth, "User Authentication", "jwt to submit votes")
 # Decisions
 **less is more**
 1. Do NOT do scaling for sequence diagrams - it makes less sense.
-2. Add 1 macro only for scaling - rather than adding N more i.e. add a scale parameter for each existing macro - currently 3 (where N is the number of existing macros).
+2. Add 1 macro only for scaling - rather than adding N more i.e. add a scale parameter for each existing macro - currently 3 (where N is the number of existing macros). So added scaling to the macro with most parameters i.e. the one that offers most user specification. Description parameter can be blank via "" by user per example above.
 
 # Proof Of Concept
 Done per https://www.mytechiebits.com/PlantUMLSpriteLibraries
