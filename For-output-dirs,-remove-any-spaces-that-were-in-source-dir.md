@@ -49,4 +49,6 @@ https://github.com/Crashedmind/plantuml-stdlib/projects/1#card-37879867
 
 ***
 ### Github Source 
+
+No longer applicable: this was doing it in the icon-builder.py 
 https://github.com/Crashedmind/aws-icons-for-plantuml/commit/eabeab91005a1a6c9b9aea265e7735776986acc7#diff-d6c5855a62cf32a4dadbc2831f0f295f
