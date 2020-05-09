@@ -16,7 +16,7 @@ AWSBare.puml - a simpler version than AWSSimplified.puml - icon only with no tex
 # Decisions
 Broadly there are 2 options - went with option 1.
 
-## Remove label and technology
+## Option 1: Remove label and technology
 1. No change to existing stdlib icon files.
 2. Add a header AWSBare.puml only; when it is added to the user puml diagram it removes the label and technology
 
@@ -31,7 +31,7 @@ rectangle "<color:e_color><$e_sprite></color>e_descr" <<e_stereo>> as e_alias
 !enddefinelong
 
 
-## Don't put label and technology in the user puml file in the first place
+## Option 2: Don't put label and technology in the user puml file in the first place
 Bare.puml - a simpler version than AWSSimplified.puml
 
 !definelong AWSEntity(e_sprite, e_color) rectangle "<color:e_color><$e_sprite></color>" !enddefinelong
