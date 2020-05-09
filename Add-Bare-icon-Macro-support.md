@@ -20,8 +20,10 @@ Broadly there are 2 options - went with option 1.
 1. No change to existing stdlib icon files.
 2. Add a header AWSBare.puml only; when it is added to the user puml diagram it removes the label and technology
 
-This is basically similar to AWSSimplified.puml but the label and technology are not added in macro i.e. AWSBare Macros looks like
+This is basically similar to AWSSimplified.puml but the label and technology are not added in macro i.e. 
 
+AWSBare Macros looks like
+````
 !definelong AWSEntity(e_alias, e_label, e_techn, e_color, e_sprite, e_stereo)
 rectangle "<color:e_color><$e_sprite></color>" <<e_stereo>> as e_alias
 !enddefinelong
@@ -29,7 +31,18 @@ rectangle "<color:e_color><$e_sprite></color>" <<e_stereo>> as e_alias
 !definelong AWSEntity(e_alias, e_label, e_techn, e_descr, e_color, e_sprite, e_stereo)
 rectangle "<color:e_color><$e_sprite></color>e_descr" <<e_stereo>> as e_alias
 !enddefinelong
+````
 
+AWSSimplified.puml Macros for comparison
+````
+!definelong AWSEntity(e_alias, e_label, e_techn, e_color, e_sprite, e_stereo)
+rectangle "<color:e_color><$e_sprite></color>\n\n==e_label" <<e_stereo>> as e_alias
+!enddefinelong
+
+!definelong AWSEntity(e_alias, e_label, e_techn, e_descr, e_color, e_sprite, e_stereo)
+rectangle "<color:e_color><$e_sprite></color>\n\n==e_label" <<e_stereo>> as e_alias
+!enddefinelong
+````
 
 ## Option 2: Don't put label and technology in the user puml file in the first place
 Bare.puml - a simpler version than AWSSimplified.puml
