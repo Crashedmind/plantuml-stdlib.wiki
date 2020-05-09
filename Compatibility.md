@@ -10,8 +10,4 @@ There are several icon libraries from several contributors - all with different 
 
 ***
 ### Project Board Card
-https://github.com/Crashedmind/plantuml-stdlib/projects/1#card-37695112
-
-
-***
 https://github.com/Crashedmind/plantuml-stdlib/projects/1#card-37879509
