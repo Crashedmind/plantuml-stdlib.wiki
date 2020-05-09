@@ -36,6 +36,9 @@ Storage
 ````
 
 # Design
+
+A bash script is used.
+
 Decided to pre-process files before icon-builder.py is run. 
 * This keeps the icon-builder.py simpler
 * This allows it to be setup as a separate workflow action
