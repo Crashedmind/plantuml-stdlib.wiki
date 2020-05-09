@@ -35,6 +35,11 @@ Security
 Storage
 ````
 
+# Design
+Decided to pre-process files before icon-builder.py is run. 
+* This keeps the icon-builder.py simpler
+* This allows it to be setup as a separate workflow action
+
 ***
 ### Project Board Card
 https://github.com/Crashedmind/plantuml-stdlib/projects/1#card-37879867
