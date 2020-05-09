@@ -29,9 +29,9 @@ Cognito(userAuth, "User Authentication", "jwt to submit votes")
 Done per https://www.mytechiebits.com/PlantUMLSpriteLibraries
 
 # Acceptance Criteria
-- [-] As a user, I can easily scale an icon by making changes to my puml file icon Macro call only, so I can show the same icon in different sizes
-- [-] As a user, I have a reference for how to do this - examples, documentation etc...
-- [-] As a user, I can scale any icon in stdlib in the same way
+- [x] As a user, I can easily scale an icon by making changes to my puml file icon Macro call only, so I can show the same icon in different sizes
+- [x] As a user, I have a reference for how to do this - examples, documentation etc...
+- [x] As a user, I can scale any icon in stdlib in the same way
 
 
 
