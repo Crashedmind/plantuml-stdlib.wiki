@@ -8,9 +8,9 @@ AWSBare.puml - a simpler version than AWSSimplified.puml - icon only with no tex
 
 
 # Acceptance Criteria
-- [ ] As a user, I want to have the option to add an icon with the bare minimum effort and info (no label or technology but with color).
-- [ ] As a user, I want the icon to appear if I call the same macro more than once.
-- [ ] As a plantuml stdlib developer, I want to render all icons with the icon image only for e.g. showing a diagram of what the icons look like.
+- [x] As a user, I want to have the option to add an icon with the bare minimum effort and info (no label or technology but with color).
+- [x] As a user, I want the icon to appear if I call the same macro more than once.
+- [x] As a plantuml stdlib developer, I want to render all icons with the icon image only for e.g. showing a diagram of what the icons look like.
 
 
 # Decisions
