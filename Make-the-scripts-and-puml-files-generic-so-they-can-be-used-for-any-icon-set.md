@@ -9,9 +9,14 @@ The repo and scripts will be used for generating other icon sets (not just AWS).
 use an environment var in script called PREFIX - it will default to ""
 config.yml is more about the icon config.
 
-### Common puml files
-Do the conversion here copy_puml ()
+### puml header files
+Manually Rename puml header to remove AWS e.g.
+AWSC4Integration.puml -> C4Integration.puml
+AWSCommon.puml -> Common.puml
 
+PREFIX = "AWS"
+Do the conversion here copy_puml ()
+"Copied file ../source/Bare.puml to ../dist/AWSBare.puml"
 ***
 ### Project Board Card
 https://github.com/Crashedmind/plantuml-stdlib/projects/1#card-37695061
