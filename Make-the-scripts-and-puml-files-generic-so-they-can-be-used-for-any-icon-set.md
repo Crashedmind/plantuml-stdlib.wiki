@@ -2,9 +2,9 @@
 The repo and scripts will be used for generating other icon sets (not just AWS).
 
 ## Generated puml files
--[x] Remove Copyright
--[x] Allow user to specify what to replace AWS with e.g. AWSEntityColoring -> OSAEntityColoring 
--[x] Move the existing various config options from script to the config.py file
+- [x] Remove Copyright
+- [x] Allow user to specify what to replace AWS with e.g. AWSEntityColoring -> OSAEntityColoring 
+- [x] Move the existing various config options from script to the config.py file
 
 ### Allow user to specify what to replace AWS with e.g. AWSEntityColoring -> OSAEntityColoring 
 use an environment var in script called PREFIX - it will default to ""
