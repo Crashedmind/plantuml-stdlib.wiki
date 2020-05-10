@@ -1,11 +1,12 @@
 # Description
-The script could and should be used with any icon set - for consistency of user experience, and tool maintenance effort.
+The repo and scripts will be used for generating other icon sets (not just AWS).
 
-# Proof Of Concept
-Tool has been used to generate several other icon sets with very minor changes.
+## Generated puml files
+1. Remove Copyright
+2. Allow user to specify what to replace AWS with e.g. AWSEntityColoring -> OSAEntityColoring 
 
-# Acceptance Criteria
-- [ ] As a user, I want a consistent experience when I use (program and view) icon sets in stdlib
+### Allow user to specify what to replace AWS with e.g. AWSEntityColoring -> OSAEntityColoring 
+Use the config.yml to specify this prefix (could also force user to create a dir with the prefix name but that's not nice).
 
 ***
 ### Project Board Card
